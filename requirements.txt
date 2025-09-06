@@ -1,0 +1,16 @@
+langchain==0.3.26
+langgraph
+langchain-core
+langchain-community
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+langchain-google-genai
+tavily-python
+pydantic
+typing-extensions
+python-dotenv
+duckduckgo-search
+unstructured
+rank_bm25
+streamlit
